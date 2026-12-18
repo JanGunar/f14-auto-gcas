@@ -6,7 +6,9 @@ takes the stick, rolls the wings level, pulls up, and gives the jet back.
 It is a small, simplified version of the Automatic Ground Collision Avoidance
 System (Auto GCAS) used on the F-16, written in C and flown on X-Plane's F-14.
 
-[Watch the demo video](demo.mp4): a script plays the pilot and puts the jet into a
+[![The F-14 dives at the ground, GCAS takes over and pulls it up](demo.webp)](demo.mp4)
+
+In this demo ([video](demo.mp4)), a script plays the pilot and puts the jet into a
 steep dive, GCAS takes over at 568 m, and the lowest point is 178 m.
 
 ## How it works
